@@ -5,8 +5,9 @@
 
 ## Деплой
 
-GitHub Pages, источник — ветка `main`, папка `/` (root). Домен задан файлом
-`CNAME`: `thisispobegano.ru`.
+Публикация: **Settings → Pages → Build and deployment → Deploy from a branch**,
+ветка `main`, папка `/` (root). Домен задан файлом `CNAME`:
+`thisispobegano.ru`.
 
 DNS для домена `thisispobegano.ru` (сейчас делегирован на Beget):
 
