@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#bc0b13">
+  <title>This is Побегано</title>
+  <meta name="description" content="This is Побегано — любительский околобеговой клуб. Сайт скоро появится.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="canonical" href="https://thisispobegano.ru/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="This is Побегано">
+  <meta property="og:title" content="This is Побегано">
+  <meta property="og:description" content="Сайт клуба скоро появится.">
+  <meta property="og:url" content="https://thisispobegano.ru/">
+  <meta property="og:image" content="https://thisispobegano.ru/assets/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Логотип This is Побегано">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="This is Побегано">
+  <meta name="twitter:description" content="Сайт клуба скоро появится.">
+  <meta name="twitter:image" content="https://thisispobegano.ru/assets/og-image.jpg">
+
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" href="assets/favicon.png" type="image/png" sizes="64x64">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+  <style>
+    :root {
+      --red: #bc0b13;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      background: var(--red);
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      min-height: 100svh;
+      padding: clamp(20px, 5vmin, 56px);
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+      background: var(--red);
+    }
+
+    .mark {
+      margin: 0;
+      line-height: 0;
+      animation: reveal 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+
+    .mark__img {
+      display: block;
+      width: clamp(190px, 34vmin, 300px);
+      max-width: 100%;
+      height: auto;
+      user-select: none;
+      -webkit-user-drag: none;
+    }
+
+    @keyframes reveal {
+      from {
+        opacity: 0;
+        transform: scale(0.96) translateY(6px);
+      }
+      to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .mark {
+        animation: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1 class="mark">
+      <img
+        class="mark__img"
+        src="assets/logo.jpg"
+        width="312"
+        height="312"
+        alt="This is Побегано"
+        fetchpriority="high"
+        decoding="async"
+      >
+    </h1>
+  </main>
+</body>
+</html>
